@@ -28,7 +28,7 @@
 		]
 	},
 	"dependencies": {
-		"@linear/sdk": "^76.0.0"
+		"@linear/sdk": "^82.1.0"
 	},
 	"peerDependencies": {
 		"@mariozechner/pi-coding-agent": "*"
